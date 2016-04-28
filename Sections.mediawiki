@@ -1,0 +1,24 @@
+==== Section headings ====
+{{see|Help:Section|MOS:HEAD}}
+
+The <code>=</code> through <code>======</code> markup are headings for the sections with which they are associated.
+* A single = is styled as the article title and should not be used within an article.
+* Headings are styled through [[CSS]] and add an <code>[edit]</code> link.
+* Four or more headings cause a table of contents to be generated automatically.
+* Do not use <em>any</em> markup after the final heading markup – this will either break the heading, or will cause the heading to not be included in an edit summary.
+
+{| border="0" cellspacing="0" cellpadding="2"
+|+ Legenda
+! WText Code
+! Markup
+! Renders as
+|-
+||<source lang="java">Sections.newSection("Section")</source>||<nowiki>== Section ==</nowiki>||== Section ==
+|-
+|-
+||<source lang="java">Sections.newSubsection("Subsection)</source>||<nowiki>=== Subsection ===</nowiki>||=== Subsection ===
+|-
+|-
+||<source lang="java">Sections.newSubSubsection("Sub-subsection")</source>||<nowiki>==== Sub-subsection ====</nowiki>||==== Sub-subsection ====
+|-
+|}
