@@ -4,12 +4,12 @@
 ! Markup
 ! Renders as
 |-
-||TextFormat.BOLD||<nowiki>'''text'''</nowiki>||'''text'''
+||<code>TextFormat.BOLD</code>||<nowiki>'''text'''</nowiki>||'''text'''
 |-
 |-
-||<source lang="java">TextFormat.ITALIC</source>||<nowiki>''text''</nowiki>||''text''
+||<code>TextFormat.ITALIC</code>||<nowiki>''text''</nowiki>||''text''
 |-
 |-
-||<source lang="java">TextFormat.ITALIC_BOLD</source>||<nowiki>'''''text'''''</nowiki>||'''''text'''''
+||<code>TextFormat.ITALIC_BOLD</code>||<nowiki>'''''text'''''</nowiki>||'''''text'''''
 |-
 |}
