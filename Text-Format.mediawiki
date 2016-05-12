@@ -6,4 +6,10 @@
 |-
 ||<source lang="java">TextFormat.BOLD</source>||<nowiki>'''text'''</nowiki>||'''text'''
 |-
+|-
+||<source lang="java">TextFormat.ITALIC</source>||<nowiki>''text''</nowiki>||''text''
+|-
+|-
+||<source lang="java">TextFormat.ITALIC_BOLD</source>||<nowiki>'''''text'''''</nowiki>||'''''text'''''
+|-
 |}
