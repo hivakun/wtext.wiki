@@ -3,3 +3,5 @@ Welcome to the wtext wiki!
 [[Sections]]
 
 [[Text Format]]
+
+[[Links]]
