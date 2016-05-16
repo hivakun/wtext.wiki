@@ -16,7 +16,7 @@ The <code>=</code> through <code>======</code> markup are headings for the secti
 ||<source lang="java">Sections.newSection("Section")</source>||<nowiki>== Section ==</nowiki>||== Section ==
 |-
 |-
-||<source lang="java">Sections.newSubsection("Subsection)</source>||<nowiki>=== Subsection ===</nowiki>||=== Subsection ===
+||<source lang="java">Sections.newSubsection("Subsection")</source>||<nowiki>=== Subsection ===</nowiki>||=== Subsection ===
 |-
 |-
 ||<source lang="java">Sections.newSubSubsection("Sub-subsection")</source>||<nowiki>==== Sub-subsection ====</nowiki>||==== Sub-subsection ====
