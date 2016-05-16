@@ -4,4 +4,12 @@ Welcome to the wtext wiki!
 
 [[Text Format]]
 
+[[Lists]]
+
 [[Links]]
+
+[[Paragraph]]
+
+[[Source]]
+
+[[Table]]
