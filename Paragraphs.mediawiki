@@ -1,2 +1,16 @@
 The creation of new paragraphs is made by the <code>ParagraphBuilder</code> class.
 This class has the builder pattern where text elements and formatting can be applied in chain.
+
+Example:
+
+<source lang="java">
+ParagraphBuilder builder = new ParagraphBuilder();
+
+builder.append("This is my first wiki page.\n");
+builder.append("That is awesome!").withFormat(TextFormat.BOLD);
+
+Paragraph paragraph = builder.buildParagraph();
+</source>
+
+The text formatting is applied to the last text inserted in the builder.
+In the example above, only the text <code>That is awesome!</code> will receive the bold text style.
