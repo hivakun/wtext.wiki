@@ -1,5 +1,3 @@
-== Complet Sample ==
-
 <source title="'WText Complet Sample'" lang="java" highlight="[3,7,8]">
 import com.github.hivakun.wtext.arq.parameter.TextFormat;
 import com.github.hivakun.wtext.document.Document;
