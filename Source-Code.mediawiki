@@ -1,1 +1,26 @@
 The WText library provides a simple way to insert programming source code. The <code>SourceBuilder</code> class  has the builder pattern where is possible to determinate a title for the code snippet, the programming language of the code and highlight specific lines.
+
+Example:
+
+<source lang="java">
+SourceBuilder builder = new SourceBuilder();
+builder.withTitle("Awesome code").withLang("java").withHighLight(3, 7, 8);
+</source>
+
+The source code can be inserted in a chain with the builder pattern.
+
+<source lang="java">
+builder.append("public class Elvis {\n");
+builder.append("\n");
+builder.append("    private static final Elvis INSTANCE = new Elvis();\n");
+builder.append("\n");
+builder.append("    private Elvis() { ... };\n");
+builder.append("\n");
+builder.append("    public static Elvis getInstance()\n");
+builder.append("    { return INSTANCE; }\n");
+builder.append("\n");
+builder.append("    public void leaveTheBuilding() { ... }\n");
+builder.append("}");
+
+Source code = builder.buildSource();
+</source>
