@@ -1,5 +1,5 @@
 The creation of new paragraphs is made by the <code>ParagraphBuilder</code> class.
-This class has the builder pattern where text elements and formatting can be applied in chain.
+This class has the builder pattern where text elements and formatting can be applied in a chain.
 
 Example:
 
