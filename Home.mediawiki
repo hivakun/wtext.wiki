@@ -12,6 +12,6 @@ Welcome to the wtext wiki!
 
 [[Source Code]]
 
-[[Table]]
+[[Tables]]
 
 [[Complete Sample]]
