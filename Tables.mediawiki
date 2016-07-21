@@ -1,0 +1,43 @@
+To create tables, the library provides the <code>TableBuilder</code> class  that has the builder pattern where is possible to determinate the table caption, border, cell padding, cell spacing and also add rows as desired.
+
+Example:
+
+<source lang="java">
+TableBuilder builder = new TableBuilder();
+builder.withCaption("Table Sample").withBorder(2).withCellpadding(1).withCellspacing(1);
+</source>
+
+The library also provides a factory class so, the users can easily create new cells or even a entire cell rows for their table. The Cells class provides one specific method for each type.
+
+Example:
+
+<source lang="java">
+Cells.newCell("MyCell");
+Cells.newCell(new Text("MyCell", TextFormat.BOLD));
+        
+Cells.newCellRow("Cell 1", "Cell 2", "Cell 3");
+Cells.newCellRow(new Text("Cell 1", TextFormat.BOLD), new Text("Cell 2", TextFormat.ITALIC));
+</source>
+
+Each line added with the builder is inserted at the end of the table.
+
+Example:
+
+<source lang="java">	
+List<Cell> fistRow = Cells.newCellRow("15/03/2016", "1.5.3", "263");
+List<Cell> secondRow = Cells.newCellRow("18/12/2015", "1.5.2", "250");
+
+builder.addNewRow(fistRow);
+builder.addNewRow(secondRow);
+</source>
+
+The table header is treated differently. To insert it, the user can use the <code>withHeader</code> method or even the builder contractor
+
+Example:
+
+<source lang="java">
+List<Cell> header = Cells.newCellRow("Date", "Version", "Revision");
+
+TableBuilder builder = new TableBuilder(header);
+builder.withHeader(header);
+</source>
