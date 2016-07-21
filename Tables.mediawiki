@@ -31,7 +31,7 @@ builder.addNewRow(fistRow);
 builder.addNewRow(secondRow);
 </source>
 
-The table header is treated differently. To insert it, the user can use the <code>withHeader</code> method or even the builder contractor
+The table header is treated differently. To insert it, the user can use the <code>withHeader</code> method or even the builder contractor.
 
 Example:
 
