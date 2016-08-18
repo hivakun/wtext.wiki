@@ -1,3 +1,5 @@
+__NOTOC__
+
 == Welcome ==
 
 Welcome to the '''WText'''! A simple java library to create wiki pages formatted with ''Mediawiki'' markup.
