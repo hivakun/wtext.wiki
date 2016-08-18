@@ -1,0 +1,75 @@
+==== Creating Links ====
+The library provides the <code>Links</code> factory class for the users easily create different types of links. Every single type can be renamed with an alias.
+There are different methods for each type.
+
+{| border="0" cellspacing="0" cellpadding="2"
+! Internal Links
+|-
+||Links.newInternalLink(String link)
+|-
+|-
+||Links.newInternalLink(String link, String rename)
+|-
+|}
+
+{| border="0" cellspacing="0" cellpadding="2"
+! External Links
+|-
+||Links.newExternalLink(String link)
+|-
+|-
+||Links.newExternalLink(String link, String rename)
+|-
+|}
+
+{| border="0" cellspacing="0" cellpadding="2"
+! File Links
+|-
+||Links.newFileLink(String link)
+|-
+|-
+||Links.newFileLink(String link, String rename)
+|-
+|}
+
+{| border="0" cellspacing="0" cellpadding="2"
+! Section Links
+|-
+||Links.newSectionLink(String section)
+|-
+|-
+||Links.newSectionLink(String section, String page)
+|-
+|-
+||Links.newSectionLink(String section, String page, String rename)
+|-
+|}
+
+The link itself is a text element. So, the user can easily format it as desired.
+
+Example:
+
+<source lang="java">
+Link myLink = Links.newExternalLink("https://github.com/hivakun/wtext");
+myLink.format(TextFormat.ITALIC);
+</source>
+
+==== Usage Example ====
+The code:
+
+<source lang="java">
+ParagraphBuilder builder = new ParagraphBuilder();
+
+builder.append("Click ");
+builder.append(Links.newExternalLink("https://github.com/hivakun/wtext/wiki", "here"));
+builder.append(" for ");
+builder.append("more information").withFormat(TextFormat.BOLD);
+builder.append(" or visite the ");
+builder.append("WText").withFormat(TextFormat.ITALIC_BOLD);
+builder.append(" web site at: ");
+builder.append(Links.newExternalLink("https://github.com/hivakun/wtext"))
+</source>
+
+will be redered as:
+
+Click [https://github.com/hivakun/wtext/wiki here] for '''more information''' or visite the '''''WText''''' web site at:[https://github.com/hivakun/wtext]
