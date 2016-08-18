@@ -72,4 +72,4 @@ builder.append(Links.newExternalLink("https://github.com/hivakun/wtext"))
 
 will be redered as:
 
-Click [https://github.com/hivakun/wtext/wiki here] for '''more information''' or visite the '''''WText''''' web site at:[https://github.com/hivakun/wtext]
+Click [https://github.com/hivakun/wtext/wiki here] for '''more information''' or visite the '''''WText''''' web site at: [https://github.com/hivakun/wtext]
